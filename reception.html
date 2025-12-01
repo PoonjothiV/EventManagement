@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reception</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+    <head>
+      <link rel="stylesheet" href="../Bootstrap/css/reception.css">
+      <style>
+        .bs-card{
+          border: 1px solid black;
+          border-radius: 100px;
+          height: 100px;
+          width: 100px;
+          gap: 10px;
+          
+        }
+      </style>
+        <link
+          rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"
+        />
+        <!-- Option 1: Include in HTML -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.3.0/font/bootstrap-icons.css">
+      </head>
+
+
+<body>
+    <!-- navbar -->
+    <nav class="navbar navbar-expand-lg bg-body-tertiary h-100 ">
+      <div class="container-fluid  fixed-top"style="background-color: black;">
+        <a class="navbar-brand" href="#">
+            <img src="../Bootstrap/image/bluewings2.jpg" alt="Bootstrap" width="80" height="80">
+          </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link active text-white nav-link:hover" aria-current="page" href="../Bootstrap/index.html">Home</a>
+        </li>
+        <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle text-white" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              Event Gallery
+            </a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item text-dark" href="../Bootstrap/corporates.html">Corporate Events</a></li>
+              <li><a class="dropdown-item text-dark" href="../Bootstrap/celebrity.html">Celebrity Mangement</a></li>
+    
+              </ul>
+          </li>
+  
+        <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle text-white" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              Customised Events
+            </a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item text-dark" href="../Bootstrap/wedding.html">Wedding Function</a></li>
+              <li><a class="dropdown-item text-dark" href="../Bootstrap/birthday.html">Birthday Function</a></li>
+              <li><a class="dropdown-item text-dark" href="../Bootstrap/reception.html">Reception</a></li>
+              </ul>
+          </li>
+  
+        <li class="nav-item">
+            <a class="nav-link text-white" href="../Bootstrap/ticket.html">Book My Events</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link text-white" href="../Bootstrap/login.html">Login</a>
+      </li>
+        
+      </ul>
+      <form class="d-flex" role="search">
+        <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search">
+        <button class="btn btn-outline-success text-white" type="submit">Search</button>
+      </form>
+    </div>
+  </div>
+</nav>
+<!-- navbarend -->
+
+<div class="" style="margin-top: 62px;">
+  <!-- Make the image responsive -->
+  <img src="../Bootstrap/image/border2.jpg" alt="" style="width: 100%; height: 350px;" class="position-absolute">
+  
+  <div class="position-absolute" style="top: 30%; left: 50%; transform: translateX(-50%);">
+    <h4 class="text-center mt-4 animate__animated animate__pulse animate__infinite" style="color: rgb(230, 33, 82);">
+      Blue Wings Event
+    </h4>
+    <p class="text-center animate__animated animate__pulse animate__infinite" style="color: rgb(230, 33, 82);">
+      Reception
+    </p>
+  </div>
+</div>
+
+<!-- Add media query for mobile responsiveness -->
+<style>
+  @media (max-width: 768px) {
+    div.position-absolute {
+      top: 20%; /* Adjust top for smaller screens */
+      left: 50%;
+      transform: translateX(-50%);
+    }
+
+    h4, p {
+      font-size: 1.2rem; /* Adjust font size for mobile */
+    }
+  }
+</style>
+
+     <!-- animate -->
+     <h2 class="text-center animate__animated animate__tada" style="margin-top: 360px;">Reception Event Management</h2>
+     <div class="container mt-4">
+       <p style="text-align: justify;">Reception Event Management is important to ensure that special occasions like weddings, 
+         corporate gatherings, or celebrations run smoothly and leave a lasting impression on attendees. Planning your wedding reception 
+         takes a lot of effort and begins with deciding on the location. The responsibility of creating a flawless reception can be daunting 
+         – from favors, food, and drink to recreation, seating charts, and children’s activities, you’ve got myriad details to consider.</p>
+       
+       <p style="text-align: justify;">The wedding reception will be the most vital event in a wedding. It constitutes the focal point of 
+         the entire wedding, as it is the common platform for guests and hosts to come together and indulge in fun and merriment, 
+         with a lavish spread of gourmet cuisine and drinks at their disposal.</p>
+       
+       <p style="text-align: justify;">The entire series of meals served at the reception, whether evening snacks, cake, dining, or late-night 
+         supper for stay-on guests, must be detailed in the invite card to avoid confusion. Every meal has to be meticulously planned to 
+         ensure no guests are dissatisfied.</p>
+     </div>
+     
+     <div class="container d-flex flex-column flex-md-row gap-5 mt-4">
+       <!-- Image Section -->
+       <div class="image">
+         <img src="../Bootstrap/image/stage7.avif" alt="Wedding Reception Image" class="img-fluid" style="max-width: 110%; height:100%;">
+       </div>
+       
+       <!-- Content Section -->
+       <div class="content">
+         <p style="text-align: justify;">Now, putting everything together to make a wedding reception unforgettable requires careful planning, 
+           which can be overwhelming for an ordinary person. However, with professional help, it becomes easy and seamless.</p>
+         
+         <p style="text-align: justify;" class="mt-4">From calculating the cost per plate with beverages for each meal to the price of laying 
+           tables with decorations, we can provide a forecast of expenses, aside from a lump sum for unexpected costs. With our extensive 
+           experience, arranging a smooth-flowing reception with all the necessary details becomes a simple task.</p>
+         
+         <p style="text-align: justify;" class="mt-4">At "Events of Happiness," we believe in serving our clients to the fullest, as reflected 
+           in our work. According to the theme, we arrange the caterers and provide the best quality food.</p>
+       </div>
+     </div>
+       <!--  -->
+  <h1 class="text-center mt-5">Related Services</h1>
+
+  
+      <!-- Card 4 -->
+      
+  <!--  -->
+      <div class="container">
+  <div class="card-group gap-5 mt-3" >
+    <div class="card">
+      <img src="../Bootstrap/image/stage9.avif" class="card-img-top" alt="...">
+          <div class="card-body">
+            <p class="card-text">A reception brings families and friends together. It provides an opportunity to get to know one another and fosters a deeper connection between individuals or guests. </p>
+            </div>
+    </div>
+    
+    <div class="card" >
+      <img src="../Bootstrap/image/stage11.avif" class="card-img-top" alt="...">
+          <div class="card-body">
+            <p class="card-text">When it comes to your wedding food, it's easy to feel underwhelmed by dishes you've seen a hundred times. You want to serve something special, right? We get it. </p>
+            </div>
+    </div>
+    
+    <div class="card" >
+      <img src="../Bootstrap/image/stage8.avif" class="card-img-top" alt="...">
+          <div class="card-body">
+            <p class="card-text">Simple stage decorations, gate decoration, wedding stage backdrop, flower garland wedding, traditional stage decoration for wedding.</p>
+            </div>
+    </div>
+    
+    <div class="card">
+      <img src="../Bootstrap/image/stage10.avif" class="card-img-top" alt="...">
+          <div class="card-body">
+            <p class="card-text">The bride and groom will dance first. This is the usual format. Then the parent dances with the couple - the father with the bride and the mother with the groom.</p>
+            </div>
+    </div>
+    
+  </div>
+</div>
+  <!--  -->
+  <h2 class="text-center mt-5">North Indian Wedding Function</h2>
+  <!--  -->
+  <div class="card-group mt-4 gap-2">
+    <!-- Mandap -->
+    <div class="card">
+      <img src="../Bootstrap/image/ganeshpooja" class="card-img-top" alt="..." style="height: 300px;">
+      <div class="card-body">
+            <h3 class="card-title text-center">Ganesh Pooja</h3>
+        </div>
+    </div>
+
+    <!-- Kanyadan -->
+    <div class="card">
+      <img src="../Bootstrap/image/haldi.avif" class="card-img-top" alt="..." style="height: 300px;">
+      <div class="card-body">
+            <h3 class="card-title text-center">Haldi Ceremony</h3>
+        </div>
+    </div>
+
+    <!-- Roka Ceremony -->
+    <div class="card">
+      <img src="../Bootstrap/image/sangeet.avif" class="card-img-top" alt="..." style="height: 300px;">
+            <div class="card-body">
+            <h3 class="card-title text-center">Saneet Ceremony</h3>
+        </div>
+    </div>
+
+    <!-- Shagunor Tilak Ceremony -->
+    <div class="card">
+      <img src="../Bootstrap/image/mehandi.avif" class="card-img-top" alt="..." style="height: 300px;">
+      <div class="card-body">
+            <h3 class="card-title text-center">Mehandi Ceremony</h3>
+        </div>
+    </div>
+</div>
+  <!--  -->
+  <div class="card-group mt-4 gap-2">
+    <!-- Mandap -->
+    <div class="card">
+        <img src="../Bootstrap/image/mandap" class="card-img-top" alt="..." style="object-fit: cover; height: 300px;">
+        <div class="card-body">
+            <h3 class="card-title text-center">Mandap</h3>
+        </div>
+    </div>
+
+    <!-- Kanyadan -->
+    <div class="card">
+        <img src="../Bootstrap/image/kanyadan" class="card-img-top" alt="..." style="object-fit: cover; height: 300px;">
+        <div class="card-body">
+            <h3 class="card-title text-center">Kanyadan</h3>
+        </div>
+    </div>
+
+    <!-- Roka Ceremony -->
+    <div class="card">
+        <img src="../Bootstrap/image/roka.jpg" class="card-img-top" alt="..." style="object-fit: cover; height: 300px;">
+        <div class="card-body">
+            <h3 class="card-title text-center">Roka Ceremony</h3>
+        </div>
+    </div>
+
+    <!-- Shagunor Tilak Ceremony -->
+    <div class="card">
+        <img src="../Bootstrap/image/roka.jpg" class="card-img-top" alt="..." style="object-fit: cover; height: 300px;">
+        <div class="card-body">
+            <h3 class="card-title text-center">Shagunor Tilak Ceremony</h3>
+        </div>
+    </div>
+</div>
+ <!--  -->
+     <div class="container text-center mt-5">
+      <h2> @ Follow Us On Instagram</h2>
+      <h3> INSTAGRAM </h3>
+      <h4><i>Blue Wings Event Management</i></h4>
+     </div>
+     <!-- follow  -->
+      <div class="container-fluid">
+  <!-- First Row of Images -->
+  <div class="row mt-3">
+    <div class="col-4 col-sm-2">
+      <img src="../Bootstrap/image/wed10.jpg" alt="" class="img-fluid equal-img">
+    </div>
+    <div class="col-4 col-sm-2">
+      <img src="../Bootstrap/image/marrage5.avif" alt="" class="img-fluid equal-img">
+    </div>
+    <div class="col-4 col-sm-2">
+      <img src="../Bootstrap/image/dec4.jpg" alt="" class="img-fluid equal-img">
+    </div>
+    <div class="col-4 col-sm-2">
+      <img src="../Bootstrap/image/stage.jpg" alt="" class="img-fluid equal-img">
+    </div>
+    <div class="col-4 col-sm-2">
+      <img src="../Bootstrap/image/stage6.jpg" alt="" class="img-fluid equal-img">
+    </div>
+    <div class="col-4 col-sm-2">
+      <img src="../Bootstrap/image/wedding1.jpg" alt="" class="img-fluid equal-img">
+    </div>
+  </div>
+
+  <!-- Second Row of Images -->
+  <div class="row mt-3">
+    <div class="col-4 col-sm-2">
+      <img src="../Bootstrap/image/marrage1.avif" alt="" class="img-fluid equal-img">
+    </div>
+    <div class="col-4 col-sm-2">
+      <img src="../Bootstrap/image/marrage2.avif" alt="" class="img-fluid equal-img">
+    </div>
+    <div class="col-4 col-sm-2">
+      <img src="../Bootstrap/image/marrage3.avif" alt="" class="img-fluid equal-img">
+    </div>
+    <div class="col-4 col-sm-2">
+      <img src="../Bootstrap/image/marrage4.avif" alt="" class="img-fluid equal-img">
+    </div>
+    <div class="col-4 col-sm-2">
+      <img src="../Bootstrap/image/marrage6.avif" alt="" class="img-fluid equal-img">
+    </div>
+    <div class="col-4 col-sm-2">
+      <img src="../Bootstrap/image/marrage7.avif" alt="" class="img-fluid equal-img">
+    </div>
+  </div>
+</div>
+
+          <!-- Footer -->
+<footer class="text-center text-lg-start  text-white mt-5" style="background-color: black;">
+  <!-- Section: Social media -->
+  <section class="d-flex justify-content-center justify-content-lg-between p-4 border-bottom">
+    <!-- Left -->
+    <div class="me-5 d-none d-lg-block">
+      <span>Get connected with us on social networks:</span>
+    </div>
+    <!-- Left -->
+
+    <!-- Right -->
+    <div>
+      <a href="" class="me-4 text-reset">
+        <i class="fa-brands fa-square-facebook" style="color: #538cee;"></i>
+      </a>
+      <a href="" class="me-4 text-reset">
+        <i class="fa-brands fa-twitter" style="color: #74C0FC;"></i>
+      </a>
+      <a href="" class="me-4 text-reset">
+        <i class="fa-brands fa-google" style="color: #ffe357;"></i>
+      </a>
+      <a href="" class="me-4 text-reset">
+        <i class="fa-brands fa-instagram" style="color: #c22468;"></i>  
+          </a>
+      <a href="" class="me-4 text-reset">
+        <i class="fa-brands fa-linkedin" style="color: #1964e6;"></i>
+      </a>
+      <a href="" class="me-4 text-reset">
+        <i class="fab fa-github"></i>
+      </a>
+    </div>
+    <!-- Right -->
+  </section>
+  <!-- Section: Social media -->
+
+  <!-- Section: Links  -->
+  <section class="">
+    <div class="container text-center text-md-start mt-5">
+      <!-- Grid row -->
+      <div class="row mt-3">
+        <!-- Grid column -->
+        <div class="col-md-3 col-lg-4 col-xl-3 mx-auto mb-4">
+          <!-- Content -->
+          <h6 class="text-uppercase fw-bold mb-4">
+            <a class="navbar-brand" href="#">
+                <img src="../Bootstrap/image/bluewings2.jpg" alt="Bootstrap" width="80" height="80">
+              </a>
+          Blue Wings
+        </h6>
+        <p>
+            Blue Wings Wedding Event is an excellent service! 
+            Their well-trained professionals helped make a event in  stress-free and memorable.
+          </p>
+        </div>
+        <!-- Grid column -->
+
+        <!-- Grid column -->
+        <div class="col-md-2 col-lg-2 col-xl-2 mx-auto mb-4">
+          <!-- Links -->
+          <h6 class="text-uppercase fw-bold mb-4">
+            Events Gallery
+          </h6>
+          <p>
+            <a href="#!" class="text-reset text-decoration-none">Corporate Events</a>
+          </p>
+         
+          <p>
+            <a href="#!" class="text-reset text-decoration-none">Fun Events</a>
+          </p>
+          <p>
+            <a href="#!" class="text-reset text-decoration-none">Celebrity Events</a>
+          </p>
+        </div>
+        <!-- Grid column -->
+
+        <!-- Grid column -->
+        <div class="col-md-3 col-lg-2 col-xl-2 mx-auto mb-4">
+          <!-- Links -->
+          <h6 class="text-uppercase fw-bold mb-4">
+            Customized Events
+          </h6>
+          <p>
+            <a href="#!" class="text-reset text-decoration-none">Wedding Events</a>
+          </p>
+          <p>
+            <a href="#!" class="text-reset text-decoration-none">Birthday Function</a>
+          </p>
+          <p>
+            <a href="#!" class="text-reset text-decoration-none">Reception</a>
+          </p>
+           </div>
+        <!-- Grid column -->
+
+        <!-- Grid column -->
+        <div class="col-md-4 col-lg-3 col-xl-3 mx-auto mb-md-0 mb-4">
+          <!-- Links -->
+          <h6 class="text-uppercase fw-bold mb-4">Contact</h6>
+          <p><i class="fas fa-home me-3"></i> Bi Kulam Road, Madurai </p>
+          <p>
+            <i class="fas fa-envelope me-3"></i>
+            bluewings@example.com
+          </p>
+          <p><i class="fas fa-phone me-3"></i> +91 99 04 56 28 22</p>
+          <p><i class="fas fa-print me-3"></i> +91 90 06 28 12 56</p>
+        </div>
+        <!-- Grid column -->
+      </div>
+      <!-- Grid row -->
+    </div>
+  </section>
+  <!-- Section: Links  -->
+
+  <!-- Copyright -->
+  <div class="text-center p-4" style="background-color: rgba(0, 0, 0, 0.05);">
+    © 2024 Copyright:
+    <a class="text-reset fw-bold" href="https://mdbootstrap.com/">Bluewings.com</a>
+  </div>
+  <!-- Copyright -->
+</footer>
+<!-- Footer -->
+      <!-- footer end -->
+
+            </body>
+</html>
+        
+     
+     

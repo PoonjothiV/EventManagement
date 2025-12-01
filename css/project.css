@@ -1,0 +1,19 @@
+*{
+    margin: 0;
+    padding: 0;
+    x: hidden;
+}
+.bs-card{
+    background-color: antiquewhite;
+    box-shadow: 3px 3px 3px 3px rgb(97, 93, 93);
+}
+.card:hover{
+    transition: all 0.3s;
+}
+.card:hover{
+    transform:scale(1.15);
+}
+.img:hover img{
+    border-radius: 20%;
+}
+
